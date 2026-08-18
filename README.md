@@ -1,3 +1,5 @@
+
+
 # How to install Windows 11 on Huawei MateBook E 2019
 
 ## Prerequisites
@@ -49,7 +51,7 @@ DISM /Unmount-Wim /MountDir:"C:\ProgramData\Huawei\Driver\OneKey Driver\temp" /c
 3. Press `Shift`+`F10`, and it will open a command prompt window. Type in **regedit** and press enter.
 4. In the Registry Editor, make the following settings:
     - Go to `Computer\HKEY_LOCAL_MACHINE\SYSTEM\Setup`. Right click on **Setup** and click New > Key. Name it **LabConfig**.
-    - Click on **LabConfig**, then right click on the right pane, and click New > DWORD (32-bit Value). Name it **BypassTPMCheck**. Double click on **ByPassTPMCheck** and change the Value data to **1**, and press OK.
+    - Click on **LabConfig**, then right click on the right pane, and click New > DWORD (32-bit Value). Name it **BypassTPMCheck**. Double click on **BypassTPMCheck** and change the Value data to **1**, and press OK.
     - Create another DWORD and change the Value data to 1 just like the above step and name it **BypassSecureBootCheck**.
 5. Close the Registry Editor and the command prompt.
 6. Click on the Back button where you left off at the "This PC can't run Windows 11" message, and continue the installation.
